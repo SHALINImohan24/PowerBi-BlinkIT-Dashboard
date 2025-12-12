@@ -1,0 +1,41 @@
+
+
+Dataset Details
+Dataset Name:BlinkIT Grocery Data.xlsx  
+Dataset Contains:
+- Item Fat Content  
+- Item Type  
+- Item Price  
+- Item Visibility  
+- Item MRP  
+- Outlet Location Type  
+- Outlet Size  
+- Grocery Store Sales & Ratings  
+
+Total Rows: ~8,523  
+Total Columns: 12
+
+Key KPIs Calculated
+- Total Sales  
+- Average Sales 
+- Total Items Sold
+- Average Rating
+- Outlet-wise Sales
+- Item Type Sales Contribution
+- Fat Content vs Sales Analysis
+
+
+Dashboard Pages
+இந்த Power BI report 1 முழுமையான dashboard page-ஆ கொண்டது:
+
+1. Overall Sales Performance Dashboard 
+   - KPIs (Sales, Avg Sales, Rating)
+   - Outlet Type vs Sales
+   - Item Type Sales Pie Chart
+   - Fat Content Bar Chart
+   - Sales Distribution (Histogram/Area Chart)
+
+
+![Dashboard Screenshot]:image.png
+
+
